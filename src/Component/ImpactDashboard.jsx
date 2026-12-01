@@ -111,11 +111,16 @@ const ImpactDashboard = () => {
 
     <section
       id="impact"
-      className="w-full py-20 px-6 md:px-12
-      bg-gradient-to-br from-[#E8E3CF] via-[#F0EBDD] to-[#DDE3D3]"
+      className="
+        w-full py-20 px-6 md:px-12
+        bg-gradient-to-br
+        from-[#123D2C]
+        via-[#174E37]
+        to-[#245C40]
+      "
     >
 
-      {/* Heading */}
+      {/* HEADING */}
       <motion.div
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -125,17 +130,32 @@ const ImpactDashboard = () => {
       >
 
         <span
-          className="inline-block px-5 py-2 rounded-full
-          bg-[#DDE3D3] text-[#405B43] text-sm font-semibold mb-4"
+          className="
+            inline-block px-5 py-2 rounded-full
+            bg-[#527A61]
+            text-[#FFFFFF]
+            text-sm font-semibold mb-4
+          "
         >
           Our Community Impact
         </span>
 
-        <h2 className="text-3xl md:text-4xl font-bold text-[#405B43]">
+        <h2
+          className="
+            text-3xl md:text-4xl
+            font-bold text-[#FFFFFF]
+          "
+        >
           Making Every Meal Count
         </h2>
 
-        <p className="text-[#5D6256] mt-4 max-w-2xl mx-auto leading-7">
+        <p
+          className="
+            text-[#DCE9DE]
+            mt-4 max-w-2xl mx-auto
+            leading-7
+          "
+        >
           Every meal shared creates an opportunity for change.
           Together, we are building stronger communities and a
           future with less food waste.
@@ -144,10 +164,13 @@ const ImpactDashboard = () => {
       </motion.div>
 
 
-      {/* Impact Cards */}
+      {/* IMPACT CARDS */}
       <div
-        className="grid grid-cols-1 sm:grid-cols-2
-        lg:grid-cols-4 gap-7 max-w-7xl mx-auto"
+        className="
+          grid grid-cols-1 sm:grid-cols-2
+          lg:grid-cols-4 gap-7
+          max-w-7xl mx-auto
+        "
       >
 
         {ImpactData.map((item, index) => (
@@ -159,7 +182,7 @@ const ImpactDashboard = () => {
             onMouseLeave={() => setHoveredCard(null)}
           >
 
-            {/* Floating Hover Image Above Card */}
+            {/* FLOATING HOVER IMAGE */}
             <AnimatePresence>
 
               {hoveredCard === item.id && (
@@ -181,15 +204,20 @@ const ImpactDashboard = () => {
                     scale: 0.9,
                   }}
                   transition={{ duration: 0.3 }}
-                  className="absolute bottom-full left-0 w-full
-                  mb-3 z-20 pointer-events-none"
+                  className="
+                    absolute bottom-full left-0
+                    w-full mb-3 z-20
+                    pointer-events-none
+                  "
                 >
 
                   <img
                     src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
                     alt="ShareAPlate food impact"
-                    className="w-full h-40 object-cover
-                    rounded-xl shadow-xl"
+                    className="
+                      w-full h-40 object-cover
+                      rounded-xl shadow-xl
+                    "
                   />
 
                 </motion.div>
@@ -199,7 +227,7 @@ const ImpactDashboard = () => {
             </AnimatePresence>
 
 
-            {/* Main Card */}
+            {/* MAIN CARD */}
             <motion.div
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -209,22 +237,36 @@ const ImpactDashboard = () => {
                 delay: index * 0.15,
               }}
               whileHover={{ y: -8, scale: 1.02 }}
-              className="bg-white rounded-2xl p-7 shadow-md
-              hover:shadow-xl border border-[#DDE3D3]
-              transition-shadow duration-300 cursor-pointer"
+              className="
+                bg-[#245C40]
+                rounded-2xl p-7
+                shadow-md
+                hover:shadow-2xl
+                border border-[#527A61]
+                transition-shadow duration-300
+                cursor-pointer
+              "
             >
 
-              {/* Card Header */}
+              {/* CARD HEADER */}
               <div className="flex items-center justify-between">
 
-                <h3 className="text-[#65705E] font-semibold text-sm">
+                <h3
+                  className="
+                    text-[#DCE9DE]
+                    font-semibold text-sm
+                  "
+                >
                   {item.title}
                 </h3>
 
                 <motion.div
                   whileHover={{ rotate: 10, scale: 1.15 }}
-                  className="w-12 h-12 rounded-xl bg-[#E8E3CF]
-                  flex items-center justify-center"
+                  className="
+                    w-12 h-12 rounded-xl
+                    bg-[#527A61]
+                    flex items-center justify-center
+                  "
                 >
 
                   <img
@@ -238,8 +280,13 @@ const ImpactDashboard = () => {
               </div>
 
 
-              {/* Animated Value */}
-              <h2 className="text-3xl font-bold text-[#405B43] mt-7">
+              {/* ANIMATED VALUE */}
+              <h2
+                className="
+                  text-3xl font-bold
+                  text-[#FFFFFF] mt-7
+                "
+              >
 
                 <AnimatedCounter
                   value={item.value}
@@ -249,26 +296,37 @@ const ImpactDashboard = () => {
               </h2>
 
 
-              {/* Growth */}
-              <p className="text-sm text-[#718C68] mt-3 font-medium">
+              {/* GROWTH */}
+              <p
+                className="
+                  text-sm text-[#A8C5AD]
+                  mt-3 font-medium
+                "
+              >
                 ↗ {item.sub_title}
               </p>
 
 
-              {/* Progress Bar */}
+              {/* PROGRESS BAR */}
               <div className="mt-6">
 
                 <div
-                  className="flex justify-between text-xs
-                  text-[#73776B] mb-2"
+                  className="
+                    flex justify-between
+                    text-xs text-[#DCE9DE]
+                    mb-2
+                  "
                 >
                   <span>Impact progress</span>
                   <span>{item.progress}%</span>
                 </div>
 
                 <div
-                  className="w-full h-2 bg-[#E8E3CF]
-                  rounded-full overflow-hidden"
+                  className="
+                    w-full h-2
+                    bg-[#527A61]
+                    rounded-full overflow-hidden
+                  "
                 >
 
                   <motion.div
@@ -281,7 +339,10 @@ const ImpactDashboard = () => {
                       duration: 1.2,
                       delay: 0.3 + index * 0.15,
                     }}
-                    className="h-full bg-[#718C68] rounded-full"
+                    className="
+                      h-full bg-[#A8C5AD]
+                      rounded-full
+                    "
                   />
 
                 </div>
@@ -297,7 +358,7 @@ const ImpactDashboard = () => {
       </div>
 
 
-      {/* Bottom Message */}
+      {/* BOTTOM MESSAGE */}
       <motion.div
         initial={{ opacity: 0, y: 25 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -306,11 +367,16 @@ const ImpactDashboard = () => {
         className="text-center mt-14"
       >
 
-        <h3 className="text-xl md:text-2xl font-bold text-[#405B43]">
+        <h3
+          className="
+            text-xl md:text-2xl
+            font-bold text-[#FFFFFF]
+          "
+        >
           Every Contribution Makes a Difference.
         </h3>
 
-        <p className="text-[#65705E] mt-2">
+        <p className="text-[#DCE9DE] mt-2">
           Share more. Waste less. Create a better tomorrow.
         </p>
 
