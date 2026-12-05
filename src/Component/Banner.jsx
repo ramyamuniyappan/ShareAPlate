@@ -4,139 +4,170 @@ import React from "react";
 const Banner = () => {
   return (
     <section
+      id="home"
       className="
-        relative flex items-center w-full
-        min-h-[600px] mt-[50px]
-        bg-cover bg-center bg-no-repeat
+        relative isolate w-full min-h-[600px]
         overflow-hidden
-        flex-col md:flex-row
+        flex items-center justify-center
+        bg-[#174E37]
       "
       style={{
         backgroundImage:
-          "url('/images/0a21d873-3192-4b9f-b738-2bc1ba1a800e-Photoroom (1).png')"
+          "url('/images/0a21d873-3192-4b9f-b738-2bc1ba1a800e-Photoroom (1).png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
       }}
     >
 
-      {/* LIGHT GREEN OVERLAY */}
-      <div className="absolute inset-0 bg-[#174E37]/55 z-0"></div>
+      {/* BACKGROUND OVERLAY */}
+      <div className="
+        absolute inset-0 z-0
+        bg-gradient-to-r
+        from-[#123D2D]/95
+        via-[#174E37]/85
+        to-[#174E37]/75
+      " />
 
-      {/* LEFT SIDE - OVERLAPPING FOOD IMAGE */}
-      <div
-        className="
-            hidden md:flex
-            relative z-10
-            w-full md:w-1/2
-            h-[300px] sm:h-[380px] md:h-[600px]
-            items-center justify-center
-          "
-      >
-        <img
-          src="/images/Overlapping Grilled Chicken Salad Bowls.png"
-          alt="Grilled Chicken Salad Bowls"
-          className="
-            w-[95%] sm:w-[90%] md:w-[1000px]
-            h-[300px] sm:h-[400px] md:h-[770px]
-            max-w-none
-            object-contain
-            transition-transform
-            rotate-1
-            duration-500
-            ease-in-out
-            hover:scale-110
-            cursor-pointer
-          "
-          style={{
-            marginTop: "10px",
-            marginLeft: "0px",
-            marginBottom: "30px"
-          }}
-        />
-      </div>
+      {/* DECORATIVE GLOW */}
+      <div className="
+        absolute -top-32 -right-20
+        w-[400px] h-[400px]
+        rounded-full
+        bg-[#B7D96C]/10
+        blur-3xl
+        z-0
+      " />
 
-      {/* RIGHT SIDE - CONTENT */}
-      <div
-        className="
-  relative z-10
-  w-full pt-25 md:w-1/2
-  flex flex-col
-  items-center md:items-start
-  text-center md:text-left
-  ml-0 md:ml-0 lg:ml-60
-  justify-center
-  px-5 sm:px-8 md:pl-[80px]
-  md:pr-[30px] lg:pr-[50px]
-  py-[30px] md:py-[50px]
-"
-      >
+      {/* CONTENT */}
+      <div className="
+        relative z-10
+        w-full max-w-5xl
+        mx-auto
+        px-5 sm:px-8
+        py-24 md:py-32
+        flex flex-col
+        items-center
+        text-center
+      ">
+
+        {/* SMALL LABEL */}
+        <div className="
+          inline-flex items-center gap-2
+          px-4 py-2 mb-7
+          rounded-full
+          border border-[#B7D96C]/40
+          bg-[#B7D96C]/10
+          text-[#D4E9A2]
+          text-xs sm:text-sm
+          font-semibold tracking-wider
+        ">
+          <span className="w-2 h-2 rounded-full bg-[#B7D96C]" />
+          SHARE FOOD • SPREAD HAPPINESS
+        </div>
 
         {/* MAIN HEADING */}
         <h1 className="
-          text-3xl sm:text-4xl lg:text-5xl
-          font-semibold leading-tight
-          text-white
+          text-4xl sm:text-5xl lg:text-7xl
+          font-bold
+          leading-[1.15]
+          tracking-tight
+          text-[#FFFDF7]
         ">
           Together, We Can Make
+
+          <span className="
+            block mt-3
+            text-[#E8A04A]
+            italic
+          ">
+            Every Meal Matter.
+          </span>
         </h1>
 
-        {/* HIGHLIGHTED HEADING */}
-        <h1 className="
-          text-3xl sm:text-4xl lg:text-5xl
-          font-semibold italic leading-tight
-          pb-5
-        ">
-          <h2 className="text-[#C65D16]">Every Meal Matter.</h2>
-        </h1>
+        {/* DECORATIVE LINE */}
+        <div className="
+          w-20 h-1
+          bg-[#B7D96C]
+          rounded-full
+          my-7
+        " />
 
         {/* DESCRIPTION */}
         <p className="
-          max-w-[520px]
-          text-sm sm:text-base
-          leading-[1.8]
-          text-white/95
-          mb-[25px]
+          max-w-[680px]
+          text-sm sm:text-base lg:text-lg
+          leading-8
+          text-[#F1F5EB]/90
+          mb-9
         ">
-          Every meal has the power to bring happiness and hope to someone.
-          Let's connect people, share available food, and make every
-          contribution count. A simple act of sharing today can create
-          a better tomorrow.
+          Every meal has the power to bring happiness and hope
+          to someone. Let's connect people, share available food,
+          and make every contribution count. A simple act of
+          sharing today can create a better tomorrow.
         </p>
 
         {/* BUTTONS */}
         <div className="
-          flex flex-wrap gap-[15px]
+          flex flex-col sm:flex-row
+          items-center justify-center
+          gap-4
+          w-full sm:w-auto
         ">
 
-          {/* FOOD PARTNER BUTTON */}
-          <button className="
-            px-[22px] py-[13px]
-            border-2 border-[#174E37]
-            rounded-md text-[15px] font-semibold
-            bg-[#174E37] text-white
-            cursor-pointer
-            transition-all duration-300
-            hover:bg-[#92B49A]
-            hover:border-[#92B49A]
-            hover:text-[#174E37]
-            hover:-translate-y-1
-          ">
-            Register as Food Partners
+          {/* FOOD PARTNER */}
+          <button
+            type="button"
+            className="
+              w-full sm:w-auto
+              px-8 py-4
+              rounded-full
+              bg-[#B7D96C]
+              text-[#174E37]
+              text-sm sm:text-base
+              font-bold
+              shadow-lg
+              transition-all duration-300
+              hover:bg-[#CBE88B]
+              hover:-translate-y-1
+              hover:shadow-xl
+            "
+          >
+            Register as Food Partner →
           </button>
 
-          {/* NGO BUTTON */}
-          <button className="
-            px-[22px] py-[13px]
-            border-2 border-[#E8F0E9]
-            rounded-md text-[15px] font-semibold
-            bg-[#E8F0E9]/10 text-white
-            cursor-pointer
-            transition-all duration-300
-            hover:bg-[#92B49A]
-            hover:border-[#92B49A]
-            hover:text-[#174E37]
-          ">
+          {/* NGO */}
+          <button
+            type="button"
+            className="
+              w-full sm:w-auto
+              px-8 py-4
+              rounded-full
+              border border-[#FFFDF7]/60
+              bg-white/10
+              backdrop-blur-sm
+              text-[#FFFDF7]
+              text-sm sm:text-base
+              font-semibold
+              transition-all duration-300
+              hover:bg-[#FFF9ED]
+              hover:text-[#174E37]
+              hover:-translate-y-1
+            "
+          >
             Register as NGO
           </button>
 
+        </div>
+
+        {/* BOTTOM MESSAGE */}
+        <div className="
+          mt-10
+          flex items-center justify-center gap-3
+          text-[#DCEBDD]
+          text-sm
+        ">
+          <span className="text-[#B7D96C] text-lg">✦</span>
+          Good food deserves a second chance.
         </div>
 
       </div>
